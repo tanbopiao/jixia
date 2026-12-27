@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jixia"
+version = "0.1.0"
+description = "稷下 — 面向智能体的内容发布协议：草稿先过质量门，通过后进入只增不覆盖的发布账本（哈希链防篡改）。"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages.find]
+where = ["src"]
